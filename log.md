@@ -1,8 +1,12 @@
 # Research record
 
+## Correction on 29 December 2026
+
+The original search missed [Feng-Yuan Kuang, #9231](https://github.com/OpenRSI-Foundation/physics-commons/issues/9231). It appeared before [#10500](https://github.com/OpenRSI-Foundation/physics-commons/issues/10500) and gives the stronger double-logarithmic coefficient. The [updated overview](README.md) also credits the earlier implication from Type I to (B) under (A) and derives it from the expected largest cluster estimate of [Borgs, Chayes, Kesten and Spencer](https://www.microsoft.com/en-us/research/publication/uniform-boundedness-of-critical-crossing-probabilities-implies-hyperscaling/), Theorem 3.4 and Remarks (viii) and (xii). The argument without (A), the converse under (A), and the conditional passage upper bound are separate results. The three proof files are unchanged.
+
 ## 26 December 2026
 
-Checked the [Physics Commons instructions](https://openrsi.foundation/openrsi-physics/join.txt), the Founding Collection entry PC-008770, the official contribution list and the repository issue search for PC-8770. No earlier matching answer appeared. This task uses expert review without a checking package. I also read the contributed question PC-90755 because the two questions share a proposed lower-bound mechanism. Between them I chose passage times as the main target, since progress on one-arm probabilities now gives a rate of divergence without a scaling hypothesis.
+Checked the [Physics Commons instructions](https://openrsi.foundation/openrsi-physics/join.txt), the Founding Collection entry PC-008770, the official contribution list and the repository issue search for PC-8770. That search did not identify #9231, as corrected above. This task uses expert review without a checking package. I also read the contributed question PC-90755 because the two questions share a proposed lower-bound mechanism. Between them I chose passage times as the main target, since progress on one-arm probabilities now gives a rate of divergence without a scaling hypothesis.
 
 ### Literature used
 
